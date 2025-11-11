@@ -1,7 +1,7 @@
 ## Olá! seja bem-vindo,me chamo Nicholas Souza 👋
 
 - 😄 Pronomes: Ele/Dele
-- 🌱 Atualmente estudo pelo programa Oracle Next Education X Alura 
+- 🌱 Atualmente estudo pelo programa Google x Coursera
 - 📫 email para contato: nicholassouzacf@gmail.com
 - ⚡ Fun fact: faço música no meu tempo livre (8
 
