@@ -20,5 +20,5 @@ Python · Java · Ruby · HTML/CSS · JavaScript · Git · SQLite
 
 ## 📫 Contato
 - Email: nicholassouzacf@gmail.com
-- LinkedIn: [https://www.linkedin.com/in/nicholas-souza-897984218/)
+- LinkedIn: https://www.linkedin.com/in/nicholas-souza-897984218/
 - GitHub: [@nicholascode-hub](https://github.com/nicholascode-hub)
