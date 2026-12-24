@@ -1,19 +1,24 @@
-## Olá! seja bem-vindo,me chamo Nicholas Souza 👋
+# Olá, sou Nicholas Souza 👋
+Junior Back-End Developer | Python · Java · Cibersegurança | Produtor Musical nas horas livres
 
-- 😄 Pronomes: Ele/Dele
-- 🌱 Atualmente estudo Cibersegurança pelo programa Google x Coursera
-- 📫 email para contato: nicholassouzacf@gmail.com
-- ⚡ Fun fact: faço música no meu tempo livre (8
+## 🔭 Agora
+- Estudando Cibersegurança (Google Cybersecurity Certificate - Coursera)
+- Desenvolvendo projetos práticos em Python, Back-End e Visão Computacional
+- Em busca da minha primeira oportunidade como Desenvolvedor Back-End Jr. (Remoto)
+
+## 🛠️ Stack
+Python · Java · Ruby · HTML/CSS · JavaScript · Git · SQLite
+
+## 📂 Projetos em Destaque
+| Projeto | O que faz | Tech |
+|---|---|---|
+| [PDF2MIDI](https://github.com/nicholascode-hub/PDF2MIDI) | Converte partituras em PDF para arquivos MIDI de forma offline e gratuita | Python |
+| [mapa-interativo-brasil](https://github.com/nicholascode-hub/mapa-interativo-brasil) | Mapa interativo do Brasil controlado por gestos das mãos via webcam | Python |
+| [hand-gesture](https://github.com/nicholascode-hub/hand-gesture) | Controle e navegação em arquivos PDF através de gestos com visão computacional | Python |
 
 
 
-<div>
-  <a href="https://github.com/nicholascode-hub"> 
-  <img height="180em" src="https://github-redme-stats.vercel.app/api?username=nicholascode-hub&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nicholascode-hub&layout=compact&langs_count=16&theme=dark"/>
-</div>
-
-
-          
-
-
+## 📫 Contato
+- Email: nicholassouzacf@gmail.com
+- LinkedIn: [https://www.linkedin.com/in/nicholas-souza-897984218/)
+- GitHub: [@nicholascode-hub](https://github.com/nicholascode-hub)
